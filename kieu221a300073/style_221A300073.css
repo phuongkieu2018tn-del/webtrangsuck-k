@@ -1,0 +1,107 @@
+
+body{
+    width: 70%;
+    margin: auto;
+}
+*{
+    box-sizing: border-box;
+}
+.header{
+    height: 70px;
+}
+.logo{
+    border-radius: 50%;
+}
+.h_logo{
+    float: left;
+    width: 250px;
+}
+li{
+    display: inline-block;
+    padding: 10px;
+    font-weight: bold;
+}
+.banner{
+    background-image: url("../images/add_banner_1.jpg");
+    height: 336px;
+    background-repeat: no-repeat;
+    
+}
+.navbar{
+    float:left;
+}
+.find{
+    float: right;
+    padding-top: 20px;
+}
+.eropi{
+    color: gray;
+    font-weight: bold;
+    font-size: 400%;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    padding-top: 220px;
+    letter-spacing: 20px;
+}
+.main{
+}
+.more{
+    clear: both;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    width: 250px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 10px;
+    color: blue;
+    font-weight: bold;
+}
+.more:hover{
+    background-color: aquamarine;
+}
+.tsb{
+    padding-top: 10px;
+    font-size: 150%;
+    color:rgb(29, 165, 165);
+    font-weight: 20px;
+}
+.box{
+    width: 24%;
+    float: left;
+    height: 500px;
+    border: solid 2px green;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+.text{
+    color: rgb(112, 112, 214);
+    text-align: center;
+    padding-top: 40px;
+}
+.red{
+    color: red;
+    font-weight: bold;
+}
+.footer{
+    background-color: aqua;
+    height: 65px;
+    padding: 10px;
+}
+.f_contact{
+    float:left;
+    width: 30%;
+}
+.f_copyright{
+    float:left;
+    width: 30%;
+}
+.f_social_icon{
+    float: right
+}
+.icon{
+    padding: 10px;
+}
+.img_content{
+    width: 100%;
+}
